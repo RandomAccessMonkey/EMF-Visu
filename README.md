@@ -1,5 +1,12 @@
 # EMF-Visu
 
+> **Status: archived, not maintained.** EMF-Visu was built in three days (November 2026)
+> entirely with AI coding agents, as a side tool for an essay. It is kept as a record of that
+> build. No further development, fixes or issue responses are planned. The physics engine has
+> automated tests but has **not** been independently reviewed; do not rely on its results for
+> teaching or research without checking them yourself. The build specification that drove the
+> project is in [docs/master_spec.md](docs/master_spec.md).
+
 An interactive electromagnetic field laboratory in which every picture is backed by a real
 calculation. Build a configuration, change a parameter, see the field respond, and read which
 equations govern it and under what assumptions.
